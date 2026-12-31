@@ -20,7 +20,18 @@ Claude 認定資格の取得を目指すための、**ブラウザだけで動�
 - UI ガイド：[docs/UI_DESIGN.md](docs/UI_DESIGN.md)
 - バックログ：[docs/BACKLOG.md](docs/BACKLOG.md)
 
-## 技術スタック（予定）
+## 開発用コマンド
+
+```bash
+npm install
+npm run dev         # 開発サーバー
+npm run typecheck   # 型チェック
+npm run test        # 単体テスト
+npm run build       # ビルド（dist/ に出力）
+npm run preview     # ビルド結果をブラウザで確認
+```
+
+## 技術スタック
 
 - Vite + React + TypeScript
 - Vitest（`src/core/` の純粋ロジック単体テスト）
