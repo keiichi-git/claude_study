@@ -11,7 +11,7 @@ Claude Code に次のように伝えるだけで実装を進められます：
 ## タスク一覧（`[ ]` 未着手 ／ `[-]` 🚧 実装中 ／ `[x]` 完了）
 
 ### Phase 1（最小版）
-- [ ] **ステップ 1**：[step01-foundation.md](step01-foundation.md) — 土台づくり（プロジェクト初期化・CI 検証・`CCAO-F` ドメイン定義と純粋ロジック）※確定済み・着手可
+- [-] **ステップ 1**：[step01-foundation.md](step01-foundation.md) — 土台づくり（プロジェクト初期化・CI 検証・`CCAO-F` ドメイン定義と純粋ロジック）※確定済み・着手可
 
 ### 覆面・独立審査（Phase 1 / Phase 2 完了時の品質点検用）
 - テンプレート：[blind-review-template.md](blind-review-template.md)
